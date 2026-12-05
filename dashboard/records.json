@@ -1,8 +1,8 @@
 {
-  "fetched_at": "2026-12-04T16:40:29.812402Z",
+  "fetched_at": "2026-12-05T16:50:26.554684Z",
   "date_range": {
-    "start": "2026-11-04",
-    "end": "2026-12-04"
+    "start": "2026-11-05",
+    "end": "2026-12-05"
   },
   "county": "Bartow",
   "state": "GA",
@@ -15,7 +15,7 @@
       "doc_type": "Foreclosures",
       "county": "Bartow",
       "state": "GA",
-      "raw": "The Daily Tribune News                                     Thursday, November 26, 2026 City: Cartersville                                     County: Bartow    NOTICE OF SALE UNDER POWER   STATE OF GEORGIA COUNTY OF BARTOW   Under and by virtue of the Power of Sale contained in a Security D"
+      "raw": "The Daily Tribune News                                     Thursday, November 26, 2026 City: Cartersville                                     County: Bartow    NOTICE OF SALE UNDER POWER   STATE OF GEORGIA COUNTY OF BARTOW   Under and by virtue of the Power of Sale contained in a Security De"
     },
     {
       "name": "Estate of THOMAS KEITH ADAMS",
@@ -33,7 +33,7 @@
       "doc_type": "Debtors and Creditors",
       "county": "Bartow",
       "state": "GA",
-      "raw": "The Daily Tribune News                                     Thursday, December 03, 2026 City: Cartersville                                     County: Bartow    NOTICE TO DEBTORS AND CREDITORS   All creditors of the Estate of SUE D. MCFADDEN, deceased, of Bartow County, Georgia, are hereby no"
+      "raw": "The Daily Tribune News                                     Thursday, December 03, 2026 City: Cartersville                                     County: Bartow    NOTICE TO DEBTORS AND CREDITORS   All creditors of the Estate of SUE D. MCFADDEN, deceased, of Bartow County, Georgia, are hereby n"
     },
     {
       "name": "Estate of JACK PHILLIP BROWNLOW",
@@ -87,7 +87,7 @@
       "doc_type": "Debtors and Creditors",
       "county": "Bartow",
       "state": "GA",
-      "raw": "The Daily Tribune News                                     Thursday, December 03, 2026 City: Cartersville                                     County: Bartow    NOTICE TO DEBTORS AND CREDITORS   State of Georgia County of Bartow   All creditors of the estate of Cheryl Lynn Nordin, deceased, l"
+      "raw": "The Daily Tribune News                                     Thursday, December 03, 2026 City: Cartersville                                     County: Bartow    NOTICE TO DEBTORS AND CREDITORS   State of Georgia County of Bartow   All creditors of the estate of Cheryl Lynn Nordin, deceased,"
     },
     {
       "name": "Estate of ARNOLD EDWARD HARNER",
