@@ -1,8 +1,8 @@
 {
-  "fetched_at": "2026-12-06T16:50:11.566928Z",
+  "fetched_at": "2026-12-07T21:27:19.518850Z",
   "date_range": {
-    "start": "2026-11-06",
-    "end": "2026-12-06"
+    "start": "2026-11-07",
+    "end": "2026-12-07"
   },
   "county": "Bartow",
   "state": "GA",
@@ -42,7 +42,7 @@
       "doc_type": "Debtors and Creditors",
       "county": "Bartow",
       "state": "GA",
-      "raw": "The Daily Tribune News                                     Thursday, December 03, 2026 City: Cartersville                                     County: Bartow    NOTICE TO DEBTORS AND CREDITORS   GEORGIA, BARTOW COUNTY   All creditors of the estate of JACK PHILLIP BROWNLOW, deceased, late of"
+      "raw": "The Daily Tribune News                                     Thursday, December 03, 2026 City: Cartersville                                     County: Bartow    NOTICE TO DEBTORS AND CREDITORS   GEORGIA, BARTOW COUNTY   All creditors of the estate of JACK PHILLIP BROWNLOW, deceased, late of B"
     },
     {
       "name": "Estate of CAROLYN LAVERN KING",
@@ -78,7 +78,7 @@
       "doc_type": "Debtors and Creditors",
       "county": "Bartow",
       "state": "GA",
-      "raw": "The Daily Tribune News                                     Thursday, December 03, 2026 City: Cartersville                                     County: Bartow    NOTICE TO DEBTORS AND CREDITORS   All creditors of the Estate of JEFFREY M. BRIDGES, deceased, of Bartow County, Georgia, are hereby"
+      "raw": "The Daily Tribune News                                     Thursday, December 03, 2026 City: Cartersville                                     County: Bartow    NOTICE TO DEBTORS AND CREDITORS   All creditors of the Estate of JEFFREY M. BRIDGES, deceased, of Bartow County, Georgia, are hereb"
     },
     {
       "name": "Estate of Cheryl Lynn Nordin",
