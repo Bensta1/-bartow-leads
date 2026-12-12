@@ -1,8 +1,8 @@
 {
-  "fetched_at": "2026-12-11T01:08:12.465043Z",
+  "fetched_at": "2026-12-12T01:11:18.268154Z",
   "date_range": {
-    "start": "2026-11-11",
-    "end": "2026-12-11"
+    "start": "2026-11-12",
+    "end": "2026-12-12"
   },
   "county": "Bartow",
   "state": "GA",
@@ -15,7 +15,16 @@
       "doc_type": "Foreclosures",
       "county": "Bartow",
       "state": "GA",
-      "raw": "The Daily Tribune News                                     Thursday, December 10, 2026 City: Cartersville                                     County: Bartow    NOTICE OF SALE UNDER POWER   GEORGIA, BARTOW COUNTY   Under and by virtue of the Power of Sale contained in that certain Security D"
+      "raw": "The Daily Tribune News                                     Thursday, December 10, 2026 City: Cartersville                                     County: Bartow    NOTICE OF SALE UNDER POWER   GEORGIA, BARTOW COUNTY   Under and by virtue of the Power of Sale contained in that certain Security De"
+    },
+    {
+      "name": "Estate of THOMAS KEITH ADAMS",
+      "address": "07 NOTICE TO DEBTORS AND  CREDITORS   \tAll creditors of the estate of THOMAS KEITH ADAMS",
+      "date": "December 11, 2026",
+      "doc_type": "Debtors and Creditors",
+      "county": "Bartow",
+      "state": "GA",
+      "raw": "Marietta Daily Journal                                     Friday, December 11, 2026 City: Marietta                                     County: Cobb     gpn07 MDJ7027 MDJ7027 gpn07 NOTICE TO DEBTORS AND  CREDITORS   \tAll creditors of the estate of THOMAS KEITH ADAMS, late of Bartow County,"
     },
     {
       "name": "Estate of JACK PHILLIP BROWNLOW",
@@ -60,7 +69,7 @@
       "doc_type": "Debtors and Creditors",
       "county": "Bartow",
       "state": "GA",
-      "raw": "The Daily Tribune News                                     Thursday, December 10, 2026 City: Cartersville                                     County: Bartow    NOTICE TO DEBTORS AND CREDITORS   All creditors of the estate of DOROTHY EVELYN CARROLL MOORE, late of Bartow County, Georgia, dece"
+      "raw": "The Daily Tribune News                                     Thursday, December 10, 2026 City: Cartersville                                     County: Bartow    NOTICE TO DEBTORS AND CREDITORS   All creditors of the estate of DOROTHY EVELYN CARROLL MOORE, late of Bartow County, Georgia, decea"
     },
     {
       "name": "Estate of Cheryl Lynn Nordin",
@@ -69,16 +78,7 @@
       "doc_type": "Debtors and Creditors",
       "county": "Bartow",
       "state": "GA",
-      "raw": "The Daily Tribune News                                     Thursday, December 10, 2026 City: Cartersville                                     County: Bartow    NOTICE TO DEBTORS AND CREDITORS   State of Georgia County of Bartow   All creditors of the estate of Cheryl Lynn Nordin, deceased, l"
-    },
-    {
-      "name": "Estate of JOHN VAZQUEZ",
-      "address": "",
-      "date": "December 10, 2026",
-      "doc_type": "Debtors and Creditors",
-      "county": "Bartow",
-      "state": "GA",
-      "raw": "The Daily Tribune News                                     Thursday, December 10, 2026 City: Cartersville                                     County: Bartow    NOTICE TO DEBTORS AND CREDITORS   All creditors of the Estate of JOHN VAZQUEZ, deceased, of Bartow County, Georgia, are hereby notif"
+      "raw": "The Daily Tribune News                                     Thursday, December 10, 2026 City: Cartersville                                     County: Bartow    NOTICE TO DEBTORS AND CREDITORS   State of Georgia County of Bartow   All creditors of the estate of Cheryl Lynn Nordin, deceased,"
     }
   ]
 }
