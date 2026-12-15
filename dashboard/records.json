@@ -1,8 +1,8 @@
 {
-  "fetched_at": "2026-12-13T23:30:58.338709Z",
+  "fetched_at": "2026-12-15T04:31:54.421554Z",
   "date_range": {
-    "start": "2026-11-13",
-    "end": "2026-12-13"
+    "start": "2026-11-15",
+    "end": "2026-12-15"
   },
   "county": "Bartow",
   "state": "GA",
@@ -24,7 +24,7 @@
       "doc_type": "Debtors and Creditors",
       "county": "Bartow",
       "state": "GA",
-      "raw": "Marietta Daily Journal                                     Friday, December 11, 2026 City: Marietta                                     County: Cobb     gpn07 MDJ7027 MDJ7027 gpn07 NOTICE TO DEBTORS AND  CREDITORS   \tAll creditors of the estate of THOMAS KEITH ADAMS, late of Bartow County, G"
+      "raw": "Marietta Daily Journal                                     Friday, December 11, 2026 City: Marietta                                     County: Cobb     gpn07 MDJ7027 MDJ7027 gpn07 NOTICE TO DEBTORS AND  CREDITORS   \tAll creditors of the estate of THOMAS KEITH ADAMS, late of Bartow County,"
     },
     {
       "name": "Estate of JACK PHILLIP BROWNLOW",
