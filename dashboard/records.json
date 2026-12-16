@@ -1,8 +1,8 @@
 {
-  "fetched_at": "2026-12-15T04:31:54.421554Z",
+  "fetched_at": "2026-12-16T03:30:06.150957Z",
   "date_range": {
-    "start": "2026-11-15",
-    "end": "2026-12-15"
+    "start": "2026-11-16",
+    "end": "2026-12-16"
   },
   "county": "Bartow",
   "state": "GA",
@@ -51,7 +51,7 @@
       "doc_type": "Debtors and Creditors",
       "county": "Bartow",
       "state": "GA",
-      "raw": "The Daily Tribune News                                     Thursday, December 10, 2026 City: Cartersville                                     County: Bartow    NOTICE TO DEBTORS AND CREDITORS   All creditors of the Estate of SUE D. MCFADDEN, deceased, of Bartow County, Georgia, are hereby no"
+      "raw": "The Daily Tribune News                                     Thursday, December 10, 2026 City: Cartersville                                     County: Bartow    NOTICE TO DEBTORS AND CREDITORS   All creditors of the Estate of SUE D. MCFADDEN, deceased, of Bartow County, Georgia, are hereby n"
     },
     {
       "name": "Estate of JAMES G. MILLER",
@@ -69,7 +69,7 @@
       "doc_type": "Debtors and Creditors",
       "county": "Bartow",
       "state": "GA",
-      "raw": "The Daily Tribune News                                     Thursday, December 10, 2026 City: Cartersville                                     County: Bartow    NOTICE TO DEBTORS AND CREDITORS   All creditors of the estate of DOROTHY EVELYN CARROLL MOORE, late of Bartow County, Georgia, decea"
+      "raw": "The Daily Tribune News                                     Thursday, December 10, 2026 City: Cartersville                                     County: Bartow    NOTICE TO DEBTORS AND CREDITORS   All creditors of the estate of DOROTHY EVELYN CARROLL MOORE, late of Bartow County, Georgia, dece"
     },
     {
       "name": "Estate of Cheryl Lynn Nordin",
