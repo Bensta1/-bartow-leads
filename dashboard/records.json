@@ -1,8 +1,8 @@
 {
-  "fetched_at": "2026-12-27T15:05:29.930097Z",
+  "fetched_at": "2026-12-28T18:35:33.249047Z",
   "date_range": {
-    "start": "2026-11-27",
-    "end": "2026-12-27"
+    "start": "2026-11-28",
+    "end": "2026-12-28"
   },
   "county": "Bartow",
   "state": "GA",
@@ -15,7 +15,7 @@
       "doc_type": "Debtors and Creditors",
       "county": "Bartow",
       "state": "GA",
-      "raw": "The Daily Tribune News                                     Thursday, December 24, 2026 City: Cartersville                                     County: Bartow    NOTICE TO DEBTORS AND CREDITORS   All creditors of the Estate of JAMES G. MILLER, deceased, of Bartow County, Georgia, are hereby n"
+      "raw": "The Daily Tribune News                                     Thursday, December 24, 2026 City: Cartersville                                     County: Bartow    NOTICE TO DEBTORS AND CREDITORS   All creditors of the Estate of JAMES G. MILLER, deceased, of Bartow County, Georgia, are hereby no"
     },
     {
       "name": "Estate of DENNIS PRIEST",
@@ -24,7 +24,7 @@
       "doc_type": "Debtors and Creditors",
       "county": "Bartow",
       "state": "GA",
-      "raw": "The Daily Tribune News                                     Thursday, December 24, 2026 City: Cartersville                                     County: Bartow    NOTICE TO DEBTORS AND CREDITORS   All creditors of the estate of DENNIS PRIEST, late of Bartow County, Georgia, deceased, are hereby"
+      "raw": "The Daily Tribune News                                     Thursday, December 24, 2026 City: Cartersville                                     County: Bartow    NOTICE TO DEBTORS AND CREDITORS   All creditors of the estate of DENNIS PRIEST, late of Bartow County, Georgia, deceased, are hereb"
     },
     {
       "name": "Estate of NORRIS LYNN CHANCE",
@@ -51,7 +51,7 @@
       "doc_type": "Debtors and Creditors",
       "county": "Bartow",
       "state": "GA",
-      "raw": "The Daily Tribune News                                     Thursday, December 24, 2026 City: Cartersville                                     County: Bartow    NOTICE TO DEBTORS AND CREDITORS   All creditors of the Estate of Ronald Kirt Fuller, late of Bartow County, Georgia, deceased, are h"
+      "raw": "The Daily Tribune News                                     Thursday, December 24, 2026 City: Cartersville                                     County: Bartow    NOTICE TO DEBTORS AND CREDITORS   All creditors of the Estate of Ronald Kirt Fuller, late of Bartow County, Georgia, deceased, are"
     },
     {
       "name": "Estate of GEORGE D. SMITH",
@@ -60,7 +60,7 @@
       "doc_type": "Debtors and Creditors",
       "county": "Bartow",
       "state": "GA",
-      "raw": "The Daily Tribune News                                     Thursday, December 24, 2026 City: Cartersville                                     County: Bartow    NOTICE TO DEBTORS AND CREDITORS   All creditors of the Estate of GEORGE D. SMITH, deceased, of Bartow County, Georgia, are hereby n"
+      "raw": "The Daily Tribune News                                     Thursday, December 24, 2026 City: Cartersville                                     County: Bartow    NOTICE TO DEBTORS AND CREDITORS   All creditors of the Estate of GEORGE D. SMITH, deceased, of Bartow County, Georgia, are hereby no"
     }
   ]
 }
