@@ -1,8 +1,8 @@
 {
-  "fetched_at": "2026-12-29T16:14:48.393132Z",
+  "fetched_at": "2026-12-30T15:52:20.738365Z",
   "date_range": {
-    "start": "2026-11-29",
-    "end": "2026-12-29"
+    "start": "2026-11-30",
+    "end": "2026-12-30"
   },
   "county": "Bartow",
   "state": "GA",
@@ -51,7 +51,7 @@
       "doc_type": "Debtors and Creditors",
       "county": "Bartow",
       "state": "GA",
-      "raw": "The Daily Tribune News                                     Thursday, December 24, 2026 City: Cartersville                                     County: Bartow    NOTICE TO DEBTORS AND CREDITORS   All creditors of the Estate of Ronald Kirt Fuller, late of Bartow County, Georgia, deceased, are"
+      "raw": "The Daily Tribune News                                     Thursday, December 24, 2026 City: Cartersville                                     County: Bartow    NOTICE TO DEBTORS AND CREDITORS   All creditors of the Estate of Ronald Kirt Fuller, late of Bartow County, Georgia, deceased, are h"
     },
     {
       "name": "Estate of GEORGE D. SMITH",
@@ -60,7 +60,7 @@
       "doc_type": "Debtors and Creditors",
       "county": "Bartow",
       "state": "GA",
-      "raw": "The Daily Tribune News                                     Thursday, December 24, 2026 City: Cartersville                                     County: Bartow    NOTICE TO DEBTORS AND CREDITORS   All creditors of the Estate of GEORGE D. SMITH, deceased, of Bartow County, Georgia, are hereby n"
+      "raw": "The Daily Tribune News                                     Thursday, December 24, 2026 City: Cartersville                                     County: Bartow    NOTICE TO DEBTORS AND CREDITORS   All creditors of the Estate of GEORGE D. SMITH, deceased, of Bartow County, Georgia, are hereby no"
     }
   ]
 }
