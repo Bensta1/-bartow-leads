@@ -1,8 +1,8 @@
 {
-  "fetched_at": "2026-12-31T16:00:19.185572Z",
+  "fetched_at": "2027-01-01T16:23:18.669950Z",
   "date_range": {
-    "start": "2026-12-01",
-    "end": "2026-12-31"
+    "start": "2026-12-02",
+    "end": "2027-01-01"
   },
   "county": "Bartow",
   "state": "GA",
@@ -15,7 +15,7 @@
       "doc_type": "Debtors and Creditors",
       "county": "Bartow",
       "state": "GA",
-      "raw": "The Daily Tribune News                                     Thursday, December 31, 2026 City: Cartersville                                     County: Bartow    NOTICE TO DEBTORS AND CREDITORS   All creditors of the Estate of JAMES G. MILLER, deceased, of Bartow County, Georgia, are hereby n"
+      "raw": "The Daily Tribune News                                     Thursday, December 31, 2026 City: Cartersville                                     County: Bartow    NOTICE TO DEBTORS AND CREDITORS   All creditors of the Estate of JAMES G. MILLER, deceased, of Bartow County, Georgia, are hereby no"
     },
     {
       "name": "Estate of DENNIS PRIEST",
@@ -24,7 +24,7 @@
       "doc_type": "Debtors and Creditors",
       "county": "Bartow",
       "state": "GA",
-      "raw": "The Daily Tribune News                                     Thursday, December 31, 2026 City: Cartersville                                     County: Bartow    NOTICE TO DEBTORS AND CREDITORS   All creditors of the estate of DENNIS PRIEST, late of Bartow County, Georgia, deceased, are hereby"
+      "raw": "The Daily Tribune News                                     Thursday, December 31, 2026 City: Cartersville                                     County: Bartow    NOTICE TO DEBTORS AND CREDITORS   All creditors of the estate of DENNIS PRIEST, late of Bartow County, Georgia, deceased, are hereb"
     },
     {
       "name": "Estate of NORRIS LYNN CHANCE",
@@ -33,7 +33,7 @@
       "doc_type": "Debtors and Creditors",
       "county": "Bartow",
       "state": "GA",
-      "raw": "The Daily Tribune News                                     Thursday, December 31, 2026 City: Cartersville                                     County: Bartow    NOTICE TO DEBTORS AND CREDITORS   All creditors of the Estate of NORRIS LYNN CHANCE, deceased, of Bartow County, Georgia, are hereby"
+      "raw": "The Daily Tribune News                                     Thursday, December 31, 2026 City: Cartersville                                     County: Bartow    NOTICE TO DEBTORS AND CREDITORS   All creditors of the Estate of NORRIS LYNN CHANCE, deceased, of Bartow County, Georgia, are hereb"
     },
     {
       "name": "Estate of Joe Wayne Hayes late of Bartow County",
@@ -60,7 +60,7 @@
       "doc_type": "Debtors and Creditors",
       "county": "Bartow",
       "state": "GA",
-      "raw": "The Daily Tribune News                                     Thursday, December 31, 2026 City: Cartersville                                     County: Bartow    NOTICE TO DEBTORS AND CREDITORS   All creditors of the Estate of MARCUS WAYNE HAWKINS, deceased, of Bartow County, Georgia, are her"
+      "raw": "The Daily Tribune News                                     Thursday, December 31, 2026 City: Cartersville                                     County: Bartow    NOTICE TO DEBTORS AND CREDITORS   All creditors of the Estate of MARCUS WAYNE HAWKINS, deceased, of Bartow County, Georgia, are here"
     },
     {
       "name": "Estate of PATRICIA CARROLL HANNAH",
