@@ -1,8 +1,8 @@
 {
-  "fetched_at": "2027-01-01T16:23:18.669950Z",
+  "fetched_at": "2027-01-02T15:06:45.297610Z",
   "date_range": {
-    "start": "2026-12-02",
-    "end": "2027-01-01"
+    "start": "2026-12-03",
+    "end": "2027-01-02"
   },
   "county": "Bartow",
   "state": "GA",
@@ -15,7 +15,7 @@
       "doc_type": "Debtors and Creditors",
       "county": "Bartow",
       "state": "GA",
-      "raw": "The Daily Tribune News                                     Thursday, December 31, 2026 City: Cartersville                                     County: Bartow    NOTICE TO DEBTORS AND CREDITORS   All creditors of the Estate of JAMES G. MILLER, deceased, of Bartow County, Georgia, are hereby no"
+      "raw": "The Daily Tribune News                                     Thursday, December 31, 2026 City: Cartersville                                     County: Bartow    NOTICE TO DEBTORS AND CREDITORS   All creditors of the Estate of JAMES G. MILLER, deceased, of Bartow County, Georgia, are hereby n"
     },
     {
       "name": "Estate of DENNIS PRIEST",
@@ -60,7 +60,7 @@
       "doc_type": "Debtors and Creditors",
       "county": "Bartow",
       "state": "GA",
-      "raw": "The Daily Tribune News                                     Thursday, December 31, 2026 City: Cartersville                                     County: Bartow    NOTICE TO DEBTORS AND CREDITORS   All creditors of the Estate of MARCUS WAYNE HAWKINS, deceased, of Bartow County, Georgia, are here"
+      "raw": "The Daily Tribune News                                     Thursday, December 31, 2026 City: Cartersville                                     County: Bartow    NOTICE TO DEBTORS AND CREDITORS   All creditors of the Estate of MARCUS WAYNE HAWKINS, deceased, of Bartow County, Georgia, are her"
     },
     {
       "name": "Estate of PATRICIA CARROLL HANNAH",
